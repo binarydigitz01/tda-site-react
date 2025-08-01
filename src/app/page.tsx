@@ -106,8 +106,8 @@ export default function Home() {
 	    </div>
       </div>
 
-      <div id="about-section" class="about">
-	    <div class="about-tda">
+      <div id="about-section" className="about">
+	    <div className="about-tda">
 	      <h1>The Data Alchemists</h1>
 	      <p>The Data Alchemists is an all-things-data club. We cover the entire spectrum of data science from Data
 		       Engineering to Analytics and Visualization to Machine Learning and Deep Learning. With the exponentially
@@ -121,71 +121,72 @@ export default function Home() {
 				                                                                                                           with similar interests.</p>
 	    </div>
 
-	    <div class="advisory-board">
+	    <div className="advisory-board">
 	      <h1>Advisory Board (2023-24)</h1>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/ppk-mit.jpg" />
 		    <h3>Dr. Poornima P Kundapur</h3>
 		    <h4>Associate Director (SWO)</h4>
 	      </div>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/rrr-mit.jpg" />
 		    <h3>Dr. Rohini R Rao</h3>
 		    <h4>Faculty Advisor</h4>
 	      </div>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/khushee-kapoor.jpg" />
 		    <h3>Khushee Kapoor</h3>
 		    <h4>Co-Founder and former President</h4>
 	      </div>
 	    </div>
-	    <div class="board">
+	    <div className="board">
 	      <h1>Board (2023-24)</h1>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/aditya-raj.jpeg" />
 		    <h3>Aditya Raj</h3>
 		    <h4>President</h4>
 	      </div>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/aditya-kasliwal.jpg" />
 		    <h3>Aditya Kasliwal</h3>
 		    <h4>Vice President</h4>
 	      </div>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/dv-santhosh-kumar.jpg" />
 		    <h3>DV Santhosh Kumar</h3>
 		    <h4>General Secretary</h4>
 	      </div>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/abhigyan-basak.jpg" />
 		    <h3>Abhigyan Basak</h3>
 		    <h4>Treasurer<br/>Head of CV & NLP</h4>
 	      </div>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/krish-goyal.jpg" />
 		    <h3>Krish Goyal</h3>
 		    <h4>Head of<br/>Technology & Management</h4>
 	      </div>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/rakshith-ravishankar.jpg" />
 		    <h3>Rakshith Ravishankar</h3>
 		    <h4>Head of<br/>DAVE & AI/ML</h4>
 	      </div>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/moksha-d-kothari.jpg" />
 		    <h3>Moksha D Kothari</h3>
 		    <h4>Head of<br/>Coding & Development</h4>
 	      </div>
-	      <div class="card_credit">
+	      <div className="card_credit">
 		    <img src="people/kartabya-krishna.jpg" />
 		    <h3>Kartabya Krishna</h3>
 		    <h4>Head of<br/>Social Media & Graphic Design</h4>
 	      </div>
 	    </div>
-	    <div class="mancomm">
+	    <div className="mancomm">
 	      <h1>Management Committee (2023-24)</h1>
-	      <div class="mancomm-table">
+	      <div className="mancomm-table">
 		    <table>
+            <tbody>
 		      <tr>
 			    <td>ADITYA DWARKANI</td>
 			    <td>ADITYA MANOJ</td>
@@ -255,13 +256,15 @@ export default function Home() {
 		      <tr>
 			    <td>VINAYAK KOTHARI</td>
 		      </tr>
+            </tbody>
 		    </table>
 	      </div>
 	    </div>
-	    <div class="mancomm">
+	    <div className="mancomm">
 	      <h1>Working Committee (2023-24)</h1>
-	      <div class="mancomm-table">
+	      <div className="mancomm-table">
 		    <table>
+            <tbody>
 		      <tr>
 			    <td>A S ARAVINTHAKSHAN</td>
 			    <td>AARNAV PUPNEJA</td>
@@ -422,6 +425,7 @@ export default function Home() {
 			    <td>YASHVARDHAN GUPTA</td>
 			    <td>YASHVI VITESH BHIMANI</td>
 		      </tr>
+              </tbody>
 		    </table>
 	      </div>
 	    </div>
