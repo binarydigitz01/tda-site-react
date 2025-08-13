@@ -52,6 +52,10 @@
 	background: #E7E7E7;
 }
 
+h1, h2, h3 {
+    font-weight: 700;
+}
+
 body {
 	overflow-x: hidden;
 	overflow-y: scroll;
@@ -249,6 +253,7 @@ footer h3 {
 	top: 220px;
 	color: #5CE1E6;
 	font-family: 'Fira Sans';
+    font-weight: 700;
 	font-size: 38pt;
 	line-height: 38pt;
 }
@@ -394,6 +399,7 @@ footer h3 {
 .activity .card_credit h3 {
 	font-size: 12pt;
 	font-family: 'Fira Sans';
+    font-weight: 700;
 	color: #ffff;
 	opacity: 0.8;
 	margin-bottom: 2px;
@@ -500,9 +506,10 @@ input[type="checkbox"] {
 	-webkit-appearance: none;
 	background: none;
 	border-radius: 1000px;
+    font-size: 12pt;
 	border: 2px solid #5CE1E6;
 	width: 40px;
-	height: 20px;
+	/* height: 20px; */
 	cursor: pointer;
 }
 
@@ -652,9 +659,22 @@ input[id="2022"]:after {
 	text-align: center;
 	font-family: 'Fira Sans';
 	margin: 20px;
-	width: 200px;
-	display: inline-block;
+	/* width: 200px; */
 	margin-bottom: 20px;
+}
+
+.advisory-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: baseline;
+}
+
+.card_credit {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .advisory-board .card_credit img,
