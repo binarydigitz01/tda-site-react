@@ -16,6 +16,7 @@ export default function Home() {
 	        <h1>The Data<br/>Alchemists</h1>
 	        <p>The official <strong>Data Science</strong> club of<br/>Manipal Institute of Technology, Manipal</p>
         </div>
+        <a name="activity"></a>
         <div id="activity-section" className="activity">
 	        <h1>Club Events & Activities</h1>
 	        <form id="filters" className="filters">
@@ -106,6 +107,7 @@ export default function Home() {
 	        </div>
         </div>
 
+        <a name="about"></a>
         <div id="about-section" className="about">
 	        <div className="about-tda">
 	            <h1>The Data Alchemists</h1>
@@ -432,7 +434,119 @@ export default function Home() {
 	            </div>
 	        </div>
         </div>
+        <a name="domains"></a>
+        <div className="domain">
+	        <h1>Our Domains</h1>
+	        <p>
+	            The Data Alchemists, the official Data Science club of MIT Manipal, is a dynamic hub
+			    for students passionate about data science and AI. We host workshops, seminars, and hands-on projects
+			    that allow members to delve into diverse aspects of data analysis, webdev, machine learning, and
+			    artificial intelligence.<br/><br/>
+			    Through these activities, the club fosters a vibrant community where aspiring data scientists can
+			    exchange ideas, enhance their skills, and stay abreast of the latest trends in the ever-evolving field
+			    of data science.<br/><br/>Let’s take a quick look over what all our departments are about:
+	        </p>
+	        <div className="domain-container">
+	            <a href="#">
+		            <div className="card_domain">
+		                <div>
+			                <img src="png/aiml.png" />
+			                <h3>Artificial Intelligence &<br/>Machine Learning (AIML)</h3>
+		                </div>
+		            </div>
+	            </a>
+	            <a href="#">
+		            <div className="card_domain">
+		                <div>
+			                <img src="png/dave.png" />
+			                <h3>Data Analytics, Visualization<br/>& Engineering (DAVE)</h3>
+		                </div>
+		            </div>
+	            </a>
+	            <a href="#">
+		            <div className="card_domain">
+		                <div>
+			                <img src="png/cv.png" />
+			                <h3>Computer Vision<br/>(CV)</h3>
+		                </div>
+		            </div>
+	            </a>
+	            <a href="#">
+		            <div className="card_domain">
+		                <div>
+			                <img src="png/nlp.png" />
+			                <h3>Natural Language Processing<br/>(NLP)</h3>
+		                </div>
+		            </div>
+	            </a>
+	            <a href="#">
+		            <div className="card_domain">
+		                <div>
+			                <img src="png/cnd.png" />
+			                <h3>Coding & Development<br/>(CnD)</h3>
+		                </div>
+		            </div>
+	            </a>
+	            <a href="#">
+		            <div className="card_domain">
+		                <div>
+			                <img src="png/smgd.png" />
+			                <h3>Social Media &<br/> Graphic Design (SMGD)</h3>
+		                </div>
+		            </div>
+	            </a>
+	        </div>
+        </div>
+
+        <a name="contact"></a>
+        <div id="contact-section" className="contact-container">
+	        <div className="contact">
+	            <h3>Contact Us</h3>
+	            <h4>Email:</h4>
+	            <a href="#"><u>tda.mit@manipal.edu</u></a>
+	            <h4>Address:</h4>
+	            <p>
+		            Innovation Centre (AB-4), Manipal Institute of Technology<br/>
+		            Eshwar Nagar, Manipal<br/>
+			        Karnataka, India (PIN: 576104)
+	            </p>
+	            <h4>Phone:</h4>
+	            <p>
+		            +91 7050 804020 : Aditya Raj (President)<br/>
+		            +91 7906 847088 : Krish Goyal (Head of Technology & Management)
+	            </p>
+	            <form>
+		            <h4>Full Name:</h4>
+		            <input type="text"/>
+		                <h4>Phone Number:</h4>
+		                <input type="text"/>
+		                    <h4>Message:</h4>
+		                    <textarea rows="4"></textarea>
+		                    <button type="submit"><i className="fa-solid fa-paper-plane"></i></button>
+	            </form>
+	        </div>
+        </div>
+
+        <footer>
+	        <h2>Made with ❤️ by <a href="credits.html"><u>Team TDA</u></a></h2>
+	        <h3>Copyright © 2024, The Data Alchemists. All Rights Reserved.</h3>
+	        <div className="redirect">
+	            <a href="https://www.instagram.com/tda.manipal"><i className="fa-brands fa-instagram"></i></a>
+	            <a href="https://github.com/TheDataAlchemists"><i className="fa-brands fa-github"></i></a>
+	            <a href="https://www.linkedin.com/company/the-data-alchemists/posts/?feedView=all"><i className="fa-brands fa-linkedin"></i></a>
+	            <a href="https://medium.com/@thedataalchemists.manipal"><i className="fa-brands fa-medium"></i></a>
+	    <a href="https://www.kaggle.com/thedataalchemists"><i className="fa-brands fa-kaggle"></i></a>
+	    <div className="logos-footer">
+		    <img src="png/logo-white.png" height="50px" />
+		    <div className="separator"></div>
+		    <img src="png/manipal-logo.png" height="50px" />
+	    </div>
+	        </div>
+        </footer>
+
 
         </div>
     );
+
+
 }
