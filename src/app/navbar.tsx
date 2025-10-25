@@ -38,6 +38,7 @@ const NavbarLinks : FC = () =>{
 
   const onWindowScroll = () => {
     const contactSection = document.getElementById("contact-section");
+    const domainSection = document.getElementById("domain-section");
     const aboutSection = document.getElementById("about-section");
     const activitySection = document.getElementById("activity-section");
 
@@ -46,9 +47,9 @@ const NavbarLinks : FC = () =>{
     const scrollY = window.scrollY;
 
     if (scrollY >= contactSection.offsetTop - 500)
-      activateNavbarLink(6);
-    else if (scrollY >= contactSection.offsetTop - 500)
-      activateNavbarLink(5);
+      activateNavbarLink(4);
+    else if (scrollY >= domainSection.offsetTop - 500)
+      activateNavbarLink(3);
     else if (scrollY >= aboutSection.offsetTop - 300)
       activateNavbarLink(2);
     else if (scrollY >= activitySection.offsetTop - 500)
@@ -66,8 +67,8 @@ const NavbarLinks : FC = () =>{
       <NavbarLinksItem href="#activity">Activity</NavbarLinksItem>
       <NavbarLinksItem href="#about">About</NavbarLinksItem>
       <NavbarLinksItem href="#domains">Domains</NavbarLinksItem>
-      <NavbarLinksItem href="#social">Social</NavbarLinksItem>
-      <NavbarLinksItem href="#alumini">Alumini</NavbarLinksItem>
+      {/* <NavbarLinksItem href="#social">Social</NavbarLinksItem>
+          <NavbarLinksItem href="#alumini">Alumini</NavbarLinksItem> */}
       <NavbarLinksItem href="#contact">Contact</NavbarLinksItem>
     </ul>
   )
@@ -81,10 +82,10 @@ const Navbar : FC = () => {
           <div className="insta">
             <a href="/">
               <Image src="/png/logo-cyan.png"
-                alt="Our Logo"
-                width={150}
-                height={150}
-                />
+                     alt="Our Logo"
+                     width={150}
+                     height={150}
+              />
             </a>
           </div>
           <NavbarLinks/>
