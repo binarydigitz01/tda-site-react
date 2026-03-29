@@ -1,34 +1,33 @@
 import Navbar from "./navbar";
 import "./home.css";
-import Image from 'next/image';
-
+import Image from "next/image";
 export default function Home() {
     return (
         <div>
-        <header>
-            <Navbar />
-        </header>
+            <header>
+                <Navbar />
+            </header>
 
-        <div className="background">
-            <div className="shadow-top"></div>
-            <div className="shadow-bottom"></div>
-            <div className="shadow-left"></div>
-        </div>
+            <div className="background">
+                <div className="shadow-top"></div>
+                <div className="shadow-bottom"></div>
+                <div className="shadow-left"></div>
+            </div>
 
-        <div className="intro">
-            <h1>The Data<br />Alchemists</h1>
-            <p>
-                The official <strong>Data Science</strong> club of
-                <br />
-                Manipal Institute of Technology, Manipal
-            </p>
-        </div>
+            <div className="intro">
+                <h1>The Data<br />Alchemists</h1>
+                <p>
+                    The official <strong>Data Science</strong> club of
+                    <br />
+                    Manipal Institute of Technology, Manipal
+                </p>
+            </div>
 
-        <a name="activity" />
+            <a id="activity" />
 
-        <div id="activity-section" className="activity">
-        <h1>Club Events & Activities</h1>
-        {/* <form id="filters" className="filters">
+            <div id="activity-section" className="activity">
+                <h1>Club Events & Activities</h1>
+                {/* <form id="filters" className="filters">
             <input type="checkbox" id="all" />
             <input type="checkbox" id="2024" />
             <input type="checkbox" id="2023" />
@@ -139,7 +138,7 @@ export default function Home() {
                 </div>
             </div>
 
-            <a name="about" />
+            <a id="about" />
 
             <div id="about-section" className="about">
                 <div className="about-tda">
@@ -181,7 +180,7 @@ export default function Home() {
                 </div>
             </div>
 
-            <a name="domains" />
+            <a id="domains" />
 
             <div className="domain" id="domain-section">
                 <h1>Our Domains</h1>
@@ -271,7 +270,7 @@ export default function Home() {
                 </div>
             </div>
 
-            <a name="contact" />
+            <a id="contact" />
 
             <div id="contact-section" className="contact-container">
                 <div className="contact">
@@ -303,7 +302,7 @@ export default function Home() {
                         <h4>Message:</h4>
                         <textarea rows={4}></textarea>
                         <button type="submit">
-                            <i className="fa-solid fa-paper-plane"></i>
+                            <i suppressHydrationWarning className="fa-solid fa-paper-plane"></i>
                         </button>
                     </form>
                 </div>
@@ -319,25 +318,25 @@ export default function Home() {
                 <h3>Copyright © 2024, The Data Alchemists. All Rights Reserved.</h3>
                 <div className="redirect">
                     <a href="https://www.instagram.com/tda.manipal">
-                        <i className="fa-brands fa-instagram"></i>
+                        <i suppressHydrationWarning className="fa-brands fa-instagram"></i>
                     </a>
                     <a href="https://github.com/TheDataAlchemists">
-                        <i className="fa-brands fa-github"></i>
+                        <i suppressHydrationWarning className="fa-brands fa-github"></i>
                     </a>
                     <a href="https://www.linkedin.com/company/the-data-alchemists/posts/?feedView=all">
-                        <i className="fa-brands fa-linkedin"></i>
+                        <i suppressHydrationWarning className="fa-brands fa-linkedin"></i>
                     </a>
                     <a href="https://medium.com/@thedataalchemists.manipal">
-                        <i className="fa-brands fa-medium"></i>
+                        <i suppressHydrationWarning className="fa-brands fa-medium"></i>
                     </a>
                     <a href="https://www.kaggle.com/thedataalchemists">
-                        <i className="fa-brands fa-kaggle"></i>
+                        <i suppressHydrationWarning className="fa-brands fa-kaggle"></i>
                     </a>
 
                     <div className="logos-footer">
-                        <Image src="/png/logo-white.png" height={50} width={50} />
+                        <Image height={50} width={50} src="/png/logo-white.png" alt="TDA Logo" />
                         <div className="separator"></div>
-                        <Image src="/png/manipal-logo.png" width={50} />
+                        <Image height={50} width={50} src="/png/manipal-logo.png" alt="Manipal Logo" />
                     </div>
                 </div>
             </footer>

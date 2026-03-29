@@ -32,9 +32,9 @@ export default function RootLayout({
         />
         <link href={font_url} rel="stylesheet" />
       </head>
-    <body>
-      {children}
-    </body>
+      <body>
+        {children}
+      </body>
     </html>
-    );
+  );
 }
